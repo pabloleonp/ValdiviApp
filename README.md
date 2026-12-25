@@ -11,7 +11,7 @@ Reúne una aplicación Android desarrollada con React Native y Expo, una portada
 ### Panel web de administración (`/admin`)
 Mapa en vivo de alertas ciudadanas, red de 989 grifos georreferenciados, métricas semanales y control de moderación por roles.
 
-![Panel web de administración ValdiviApp](docs/images/backoffice-dashboard.png)
+<img width="1600" height="765" alt="backoffice-dashboard" src="https://github.com/user-attachments/assets/4474d49e-8d44-48f3-bd3e-7f8189face31" />
 
 ### Portal público de descarga
 Portada web responsiva con acceso directo al instalador Android (`.apk`) y código QR.
